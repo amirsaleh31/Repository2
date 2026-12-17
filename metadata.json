@@ -1,0 +1,6 @@
+{
+  "name": "مساعد المعلم الذكي",
+  "description": "منصة متكاملة بالذكاء الاصطناعي للمعلمين والسناتر لإنشاء الامتحانات وكويزات التسميع اليومية والواجبات والأوراق العلاجية واستوديو الطباعة الموفر للورق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
